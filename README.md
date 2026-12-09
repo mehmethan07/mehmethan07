@@ -1,6 +1,6 @@
 # Merhaba, ben Mehmet Han 👋
 
-Kocaeli Üniversitesi Bilişim Sistemleri Mühendisliği öğrencisiyim. KOU Racing Formula Student Elektrikli araç takımında telemetri yazılımı geliştiriyorum. Web, mobil ve gömülü sistemlerle çalışıyorum.
+Kocaeli Üniversitesi Bilişim Sistemleri Mühendisliği öğrencisiyim. Web, mobil ve gömülü sistemlerle çalışıyorum.
 
 ## Öne çıkan projeler
 
